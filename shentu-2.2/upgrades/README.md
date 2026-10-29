@@ -1,4 +1,4 @@
-# v2.19.0 upgrade
+# v2.20.0 upgrade
 
 The upgrade is scheduled at block height [31,812,210](https://www.mintscan.io/shentu/block/31812210), approximately on `October 29th 2026, 15:50UTC`.
 
